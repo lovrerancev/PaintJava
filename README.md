@@ -1,6 +1,6 @@
 # PaintJava
 
-Jednostavna Java Swing aplikacija za crtanje grafickih objekata napravljena za OOUP laboratorijsku vjezbu.
+Jednostavna Java Swing aplikacija za crtanje grafickih objekata napravljena u svrhu primjene oblikovnih obrazaca
 
 ## Preduvjeti
 
@@ -16,14 +16,14 @@ Jednostavna Java Swing aplikacija za crtanje grafickih objekata napravljena za O
 
 ## Pokretanje iz terminala
 
-U root direktoriju projekta pokreni:
+U root:
 
 ```powershell
 javac -d bin (Get-ChildItem -Recurse src -Filter *.java).FullName
 java -cp bin hr.fer.ooup.main
 ```
 
-Ako koristis Command Prompt umjesto PowerShella:
+Cmd:
 
 ```bat
 dir /s /b src\*.java > sources.txt
